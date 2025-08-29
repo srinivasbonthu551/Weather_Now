@@ -1,0 +1,63 @@
+.app {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(to right, #6db3f2, #1e69de);
+  min-height: 100vh;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+}
+
+.search {
+  margin-bottom: 1.5rem;
+}
+
+.search input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  width: 200px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 10px;
+}
+
+.search button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #0b3d91;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background: #072f6b;
+}
+
+.error {
+  background: #ff4d4d;
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  margin: 0;
+}
+
+.card .temp {
+  font-size: 2rem;
+  font-weight: bold;
+}
